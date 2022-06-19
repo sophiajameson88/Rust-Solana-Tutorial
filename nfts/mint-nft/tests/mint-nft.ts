@@ -1,6 +1,6 @@
 import * as anchor from "@project-serum/anchor";
 // ** Comment this to use solpg imported IDL **
-import { MintNft } from "../target/types/mint-nft";
+import { MintNft } from "../target/types/mint_nft";
 
 
 describe("nft-marketplace", async () => {
